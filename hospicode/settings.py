@@ -51,7 +51,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'Hospicode.urls'
+ROOT_URLCONF = 'hospicode.urls'
 
 TEMPLATES = [
     {
@@ -68,7 +68,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'Hospicode.wsgi.application'
+WSGI_APPLICATION = 'hospicode.wsgi.application'
 
 
 # Database
@@ -121,6 +121,8 @@ STATICFILES_DIRS =[BASE_DIR/'static']
 
 MEDIA_URL = ''
 MEDIA_ROOT = BASE_DIR/'media'
+
+AUTH_USER_MODEL = 'accounts.CustomUser'
 
 
 # Email
